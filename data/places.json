@@ -1,0 +1,62 @@
+[
+  {
+    "id": "asterwatch",
+    "name": "Asterwatch",
+    "type": "The northern observatory",
+    "x": 23,
+    "y": 29,
+    "book": "a-crown-of-borrowed-stars",
+    "description": "At the edge of a sea cliff, astronomers keep a record of every light in the sky. The oldest charts are locked away. The newest ones refuse to stay the same.",
+    "detail": "The observatory bell rings only when a star is lost. Lately, the keepers have stopped winding it."
+  },
+  {
+    "id": "vey-harbor",
+    "name": "Vey Harbor",
+    "type": "The tidebound coast",
+    "x": 29,
+    "y": 62,
+    "book": "the-sea-that-kept-the-moon",
+    "description": "A working harbor built above the streets of a drowned city. For one night each year, the sea steps back and the old shops open their doors.",
+    "detail": "Visitors are told to leave before the second bell. Nobody agrees on what happens at the third."
+  },
+  {
+    "id": "orenth",
+    "name": "Orenth",
+    "type": "The sleeping kingdom",
+    "x": 55,
+    "y": 24,
+    "book": "when-the-last-kingdom-wakes",
+    "description": "Beyond a forest of restless trees, a white-stone palace waits at a table set for guests who have not yet arrived. Its people have been dreaming for three centuries.",
+    "detail": "The road to the palace changes according to what its traveller is willing to leave behind."
+  },
+  {
+    "id": "little-elsewhere",
+    "name": "Little Elsewhere",
+    "type": "The uncharted island",
+    "x": 78,
+    "y": 45,
+    "book": "the-house-of-sleeping-maps",
+    "description": "A small island that rarely stays where the maps put it. Its most notable house walks to meet visitors, and the kettle is almost always on.",
+    "detail": "Local advice: ask the house for directions, but ask the fox whether you should follow them."
+  },
+  {
+    "id": "edrin-orchard",
+    "name": "Edrin Orchard",
+    "type": "The glass sanctuary",
+    "x": 54,
+    "y": 67,
+    "book": "the-orchard-of-glass-saints",
+    "description": "Glass trees rise around a silent city sanctuary. Each blossom marks an answered prayer. The keepers gather the fallen petals before the gates open.",
+    "detail": "Nothing in the orchard is supposed to break. The oldest keepers still carry gloves."
+  },
+  {
+    "id": "ashbridge",
+    "name": "Ashbridge",
+    "type": "The river of remembered oaths",
+    "x": 76,
+    "y": 77,
+    "book": "a-promise-written-in-ash",
+    "description": "A crossing where promises take visible form. Pale threads stretch between strangers, families and old enemies. Some continue far beyond the horizon.",
+    "detail": "A thread cannot tell you whether to keep a promise. It can only tell you that one was made."
+  }
+]

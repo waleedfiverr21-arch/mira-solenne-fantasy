@@ -1,0 +1,26 @@
+{
+  "name": "mira-solenne-fantasy",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/worlds.test.mjs"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "@supabase/supabase-js": "2.119.2",
+    "@fontsource/cinzel": "^5.2.0",
+    "@fontsource/alegreya": "^5.2.0",
+    "@fontsource/outfit": "^5.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "^5.9.0"
+  }
+}

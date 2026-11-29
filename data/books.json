@@ -1,0 +1,188 @@
+[
+  {
+    "slug": "a-crown-of-borrowed-stars",
+    "title": "A Crown of Borrowed Stars",
+    "genre": "Epic fantasy",
+    "series": "The Asterfall Cycle",
+    "order": 1,
+    "tone": "Awe, secrets & impossible choices",
+    "hook": "The stars are going out. Someone has been wearing them.",
+    "description": [
+      "Tessa Vale has spent her life drawing skies that other people understand. At Asterwatch, the kingdom’s last working observatory, a good map is one that agrees with yesterday’s. Hers no longer do.",
+      "When she discovers a crown threaded with stolen constellations, the missing lights begin to make a terrible kind of sense. Returning them could save the coast from a darkness that has already swallowed three islands. It could also wake the thing the crown was made to keep asleep.",
+      "With an exiled navigator and a map that changes whenever she lies, Tessa leaves the observatory to find the first star that fell. Someone else has already followed its light."
+    ],
+    "themes": [
+      "Stolen constellations",
+      "A reluctant cartographer",
+      "The price of knowing"
+    ],
+    "place": "asterwatch",
+    "compass": { "scope": "series", "tone": "wonder", "pull": "discovery" },
+    "excerpt": [
+      "The first missing star was small enough to blame on the weather. Tessa marked its place with an open circle and waited for the clouds to move. At Asterwatch, patience was considered a scientific instrument. She had never found it particularly accurate.",
+      "By midnight the sky was clear. The circle remained empty. She turned yesterday’s chart toward the lamp, careful not to drip oil on the vellum. A pinprick of silver sat exactly where the darkness was now. She had inked it herself. She remembered because the nib had caught, leaving a tiny tail.",
+      "Somebody knocked below the observatory floor. Not at the door. Below the floor. Tessa lifted her feet from the brass footrail and listened. Three measured taps, a pause, then two more. The old signal for a visitor who did not wish to be seen.",
+      "There was no room beneath the observatory. There was a cliff, and below that the sea, and below that whatever the sea was keeping. Her tutor had been very specific about the order. He had been less specific about why the lowest cupboard had a lock on the inside.",
+      "Tessa took the lamp. The knocking stopped as she crossed the room. On the desk behind her, the silver point on yesterday’s chart darkened slowly, as if something on the other side of the paper had pressed a thumb against it.",
+      "Inside the cupboard lay a crown no larger than a teacup. It gave off the pale, cold light of winter stars. One setting was empty. Before Tessa could touch it, a voice from below the floor said her name. Not as a question. As a warning."
+    ]
+  },
+  {
+    "slug": "the-sea-that-kept-the-moon",
+    "title": "The Sea That Kept the Moon",
+    "genre": "Epic fantasy",
+    "series": "The Asterfall Cycle",
+    "order": 2,
+    "tone": "Tidal magic & tested loyalties",
+    "hook": "Every tide returns something. This one brings back a city.",
+    "description": [
+      "Beyond the coast of Vey, a drowned city surfaces for one night each year. This time, it has arrived six months early. Its windows are lit. Its bells are ringing. And every door bears Tessa’s name.",
+      "The navigator who helped her return the first stolen stars knows more about the city than he has admitted. To cross its threshold, he must give up the secret that kept him alive. Tessa must decide whether loyalty means keeping a promise or refusing to let it be kept.",
+      "Beneath the returning streets, a moon lies caught in the roots of the world. Freeing it will change the tides. Leaving it there will change everything else."
+    ],
+    "themes": [
+      "A city beneath the tide",
+      "A difficult allegiance",
+      "Moon-bound magic"
+    ],
+    "place": "vey-harbor",
+    "compass": { "scope": "series", "tone": "wonder", "pull": "loyalty" },
+    "excerpt": [
+      "The harbour bell rang at low tide. It had not rung in eighty years. People came out of their houses carrying the ordinary things they had been holding: a spoon, a boot, a half-finished letter. Nobody wanted to be the first to put something down.",
+      "Tessa stood at the water’s edge and watched a street rise out of the sea. The paving stones shone beneath a skin of retreating water. Shop windows appeared, then doorways, then a line of lamps burning with the steady blue of a flame that had never known air.",
+      "Beside her, Iven stopped breathing. It was a small thing, almost nothing, but she had learned the shapes of his silences. This one had edges. She looked at the street again. Above the nearest door, someone had carved her name into the stone.",
+      "‘You said it came back in winter,’ she told him. He kept his eyes on the water. A gull landed on the newly uncovered road and immediately took flight. ‘It does,’ he said. She waited. The bell rang again, more gently this time, as if it had noticed them listening.",
+      "A woman opened a window on the second floor of a house that had been underwater a minute before. She shook out a white cloth. She did not look toward the crowd. Down the street, a baker turned a sign from CLOSED to OPEN.",
+      "Iven took Tessa’s wrist before she could step onto the stones. His hand was cold. ‘If anyone asks how long we’ve been away,’ he said, ‘let me answer.’ Beyond him, in the bakery window, a clock began to run backward. The bread on the sill was still warm."
+    ]
+  },
+  {
+    "slug": "when-the-last-kingdom-wakes",
+    "title": "When the Last Kingdom Wakes",
+    "genre": "Epic fantasy",
+    "series": "The Asterfall Cycle",
+    "order": 3,
+    "tone": "Ancient forests & the cost of change",
+    "hook": "A kingdom can sleep for centuries. A promise cannot.",
+    "description": [
+      "For three hundred years, the forest of Orenth has grown around a sleeping kingdom. Its people dream the same unfinished dream. Its queen has not taken a breath since the night the stars were bound.",
+      "Tessa’s last chart ends at the palace gates. To finish it, she must wake a kingdom that remembers the world before the crown, before the drowned city, before anybody agreed on which side had won. The truth offers no clean way home.",
+      "In the final Asterfall novel, saving the world means giving up the version of it Tessa hoped to keep. Some doors open only when you stop asking them to lead backward."
+    ],
+    "themes": [
+      "An enchanted forest",
+      "A kingdom out of time",
+      "Choosing what comes next"
+    ],
+    "place": "orenth",
+    "compass": {
+      "scope": "series",
+      "tone": "wonder",
+      "pull": "transformation"
+    },
+    "excerpt": [
+      "The forest had been asleep for so long that nobody remembered which trees were supposed to move. Tessa discovered the distinction when an oak stepped aside to let her pass. It did so reluctantly, with a sound like an old chair drawn back from a table.",
+      "Beyond it lay a road of white stones. No moss grew between them. No leaves had settled there. A deer stood at the first bend, its antlers threaded with the copper-coloured leaves of a season the rest of the forest had forgotten.",
+      "Tessa unfolded the last chart. The palace was where she expected it to be. The road was not. On the paper it curved toward a gate; in front of her it ended at a dining table set for three. One chair had been pulled out. One cup was steaming.",
+      "She had learned to be careful with invitations. She had also learned that refusing one did not always make it disappear. The deer watched her over the back of the empty chair. Somewhere in the trees, a woman laughed once and then fell quiet.",
+      "At the far end of the table lay a pair of spectacles, a knife for peeling fruit, and an unfinished letter. The ink on the last word was wet. Tessa recognised the handwriting before she read her own name. Her fingers tightened on the edge of the chart.",
+      "The oak behind her settled back into place. ‘You are late,’ said the deer. Its voice was neither kind nor unkind. It sounded like someone stating the weather. Tessa looked at the waiting cup. ‘For what?’ she asked. The deer lowered its head. ‘That depends on what you came to wake.’"
+    ]
+  },
+  {
+    "slug": "the-house-of-sleeping-maps",
+    "title": "The House of Sleeping Maps",
+    "genre": "Cozy fantasy",
+    "series": null,
+    "order": null,
+    "tone": "Quiet wonder & a place to belong",
+    "hook": "Some maps show you the way. These have opinions.",
+    "description": [
+      "Nell inherits a house on an island that appears on no chart. Along with the keys come a kettle, an unpaid bill for dragon-proof ink, and a handwritten rule: never wake a map after midnight.",
+      "The maps have been sleeping badly. One keeps drawing a road to a town that no longer exists. Another has begun to leave the house at night. Nell, who has spent years being useful to everyone except herself, would prefer an inheritance with fewer moving parts.",
+      "But the house has room for lost things. And when an unmarked map starts to draw the place Nell has been avoiding, she begins to wonder whether finding her way home might mean choosing a different one."
+    ],
+    "themes": [
+      "A peculiar inheritance",
+      "Found family",
+      "Tea before adventure"
+    ],
+    "place": "little-elsewhere",
+    "compass": {
+      "scope": "standalone",
+      "tone": "comfort",
+      "pull": "discovery"
+    },
+    "excerpt": [
+      "The house met Nell at the dock. This was not what the letter had led her to expect. The letter had described a modest property within walking distance of the harbour. It had said nothing about whose legs would be doing the walking.",
+      "‘You’re early,’ said a voice from the kitchen window. A fox leaned out, wearing a pair of spectacles much too large for its face. ‘The kettle isn’t ready.’ Nell looked down at the suitcase in her hand, then up at the house, then back at the empty path where the house had presumably been.",
+      "She had prepared for damp. She had prepared for debts. She had not prepared for the front steps to settle themselves politely beside her boots. Somewhere behind the window, a cupboard opened and shut. The fox sighed. ‘Mind the second step. It’s been feeling dramatic.’",
+      "Inside, the air smelled of paper, rain and the particular kind of toast made by someone who has forgotten about it. Maps covered every wall. Some were rolled. Some were framed. One had pulled a small blanket over itself and was making a noise like a sleeping bee.",
+      "On the kitchen table lay an envelope with her name on it. Beneath it was a bill, written in green ink, for three bottles of something called cartographic patience. Nell set down her suitcase. For the first time in months, nobody appeared to need an immediate answer from her.",
+      "The fox pushed a cup across the table. ‘Milk?’ it asked. Nell nodded. A map by the sink stirred in its frame. In its lower corner, a tiny road began to draw itself toward a place she had promised never to return to. The fox glanced at it and quietly shut the curtains."
+    ]
+  },
+  {
+    "slug": "the-orchard-of-glass-saints",
+    "title": "The Orchard of Glass Saints",
+    "genre": "Dark fantasy",
+    "series": null,
+    "order": null,
+    "tone": "Beautiful unease & buried bargains",
+    "hook": "In the orchard, every miracle leaves a crack.",
+    "description": [
+      "The glass trees of Edrin flower when a prayer is answered. For generations, the orchard’s keepers have tended them in silence. The city has never asked what grows beneath their roots.",
+      "When apprentice keeper Sera finds a saint with her mother’s face, she begins to count the miracles against the people who have disappeared. Her teachers offer explanations. The trees offer memories. Neither can be trusted to tell the whole story.",
+      "To break the bargain holding the city together, Sera must decide which truths deserve daylight, and whether a beautiful thing is still worth saving when you know what it costs."
+    ],
+    "themes": [
+      "Glass-tree miracles",
+      "A keeper’s secret",
+      "Beauty with a cost"
+    ],
+    "place": "edrin-orchard",
+    "compass": {
+      "scope": "standalone",
+      "tone": "shadow",
+      "pull": "transformation"
+    },
+    "excerpt": [
+      "The tree flowered at dawn, which meant that somewhere in the city a prayer had been answered. Sera carried the basin beneath its lowest branch and waited for the petals to fall. Glass made a different sound when it was alive. Softer. More like a promise being carefully set down.",
+      "She had been a keeper for eleven months. In that time she had learned to gather the blossoms, polish the saints, and never ask why some trees bore names instead of fruit. Her teachers called this discipline. Her mother, before she disappeared, had called it something else.",
+      "At the centre of the orchard stood a figure she had not seen before. The glass was still cloudy around its hands. Dawn passed through its shoulders in thin ribbons of pink and white. Sera put down the basin. One petal struck the stone path and did not break.",
+      "The saint had her mother’s face. Not the face from the portrait at home, carefully composed for a painter who charged by the hour. The face Sera remembered from the kitchen: tired, amused, about to say something she would probably regret.",
+      "A bell rang at the orchard gate. The senior keeper was coming. Sera should have called out. There were procedures for a new saint, forms to complete, a name to enter in the flowering book. Instead she touched the glass sleeve with one finger.",
+      "Inside the figure, something moved. It was no more than a flicker, a small refusal of the light. Then a crack appeared across the saint’s palm, and from it came the smell of the bread her mother used to burn. Behind Sera, the gate opened. ‘Step away,’ said the keeper. He sounded afraid."
+    ]
+  },
+  {
+    "slug": "a-promise-written-in-ash",
+    "title": "A Promise Written in Ash",
+    "genre": "Romantic fantasy",
+    "series": null,
+    "order": null,
+    "tone": "Slow-burning love & impossible loyalties",
+    "hook": "They remember the promise. Neither remembers making it.",
+    "description": [
+      "At the Ashbridge, every oath becomes visible. Most are no more than a pale thread between two hands. The one connecting Elin to a stranger across the river is burning.",
+      "He claims to be the last keeper of a ruined court. She knows him only from dreams that leave soot on her pillow. To understand the promise between them, they must travel through a country where forgetting has become a kind of currency.",
+      "But the truth is not waiting at the end of the road. It has been travelling beside them. And loving someone again may mean choosing differently from the people they used to be."
+    ],
+    "themes": [
+      "A binding oath",
+      "Memory as currency",
+      "A second chance at a first meeting"
+    ],
+    "place": "ashbridge",
+    "compass": { "scope": "standalone", "tone": "longing", "pull": "loyalty" },
+    "excerpt": [
+      "The thread appeared halfway across the bridge. Elin felt it before she saw it: a small warmth at the base of her thumb, the kind left by a cup held too long. She stopped beside the third stone arch. Beneath her, the river carried yesterday’s ash toward the sea.",
+      "A man stood at the other end of the thread. He had taken off his gloves. That was the first thing she noticed. The second was that he looked exactly as frightened as she felt. Between them, a line of red light trembled in the cold morning air.",
+      "‘Don’t pull it,’ he said. Elin had not intended to. She resented being told all the same. Around them, people continued to cross the bridge, giving the bright thread the polite distance usually reserved for other people’s arguments. A child reached toward it. Her mother drew her away.",
+      "Elin turned her hand. The thread followed, casting a soft copper glow across her palm. She had seen oath-threads before. Her parents’ had been a quiet silver. Her brother’s promise to return a borrowed horse had been green, which the horse had apparently found reassuring.",
+      "This one was burning. A fleck of ash settled on the man’s sleeve. He brushed it away without looking down. Elin recognised the gesture with such sudden force that she nearly stepped backward. She had watched him do it in a dream. In the dream, the sleeve had been torn.",
+      "‘Do I know you?’ she asked. He looked at the space between their hands. The thread brightened, then dimmed. ‘I was hoping,’ he said carefully, ‘that you could tell me.’ Under the arch, the river went still. For one breath, its reflection showed them both wearing crowns."
+    ]
+  }
+]
